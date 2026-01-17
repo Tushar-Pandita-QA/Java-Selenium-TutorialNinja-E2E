@@ -4,6 +4,8 @@ This project is a **Java Selenium WebDriver automation suite** designed to demon
 
 The script showcases key user interactions commonly performed on e-commerce platforms, making it a great reference for those learning **Selenium, Java, and test automation best practices**.
 
+---
+
 ## Project Purpose
 
 Automated testing is an essential skill in modern software development. Manual testing can be slow and error-prone, especially when repeatedly testing common workflows like account creation, searching for products, and submitting reviews.  
